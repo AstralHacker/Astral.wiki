@@ -1,0 +1,8 @@
+__**About me**__
+Hi, I'm Astral. I'm a young hacker, programmer, nerd, autistic, and more.
+Please enjoy my projects, and as always, keep it civil!
+__**Definitions**__
+JS(JavaScript)
+PY(Python)
+LPE(Local Privilege Escalation)
+EXP(Exploit)
